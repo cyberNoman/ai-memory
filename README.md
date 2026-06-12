@@ -3,6 +3,7 @@
   <p><strong>The Open-Source Multi-AI Orchestration System</strong></p>
   <p><i>Turn any IDE into a coordinated team of AI agents: Claude, Gemini, DeepSeek, and Local Models working together.</i></p>
 
+  [![GitHub release](https://img.shields.io/github/v/release/cyberNoman/ai-memory?color=success)](#)
   [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
   [![MCP Protocol](https://img.shields.io/badge/MCP-Supported-green.svg)](https://modelcontextprotocol.io/)
   [![GitHub template](https://img.shields.io/badge/Template-Ready-orange.svg)](#)
@@ -13,6 +14,11 @@
 **AI-Memory** is a revolutionary file-based AI orchestration framework. It transforms a simple folder (`_AI_MEMORY/`) into a command center where different AI models take on specialized roles (CTO, Security Auditor, Builder, Code Reviewer) to collaborate on your project without stepping on each other's toes.
 
 No complex infrastructure. No expensive SaaS lock-in. Just standard markdown files, local scripts, and a built-in **Model Context Protocol (MCP)** server that plugs directly into modern AI IDEs like **Claude Code, Cursor, Windsurf, and Zed**.
+
+## 📖 Why I Built This
+As a solo founder, I needed a team. I needed a CTO to design systems, a Security Auditor to check my code, a UX expert to refine interfaces, and a tireless builder to write boilerplate. 
+
+I couldn't afford to hire them, but I realized I could *orchestrate* them. **AI-Memory** is the exact system I built to seamlessly coordinate 5 different AI models (Claude, Gemini, DeepSeek, Kimi, and local Gemma) to act as my engineering department. They read from the same memory, they respect the same rules, and they pass the baton perfectly.
 
 ## ✨ Features
 
