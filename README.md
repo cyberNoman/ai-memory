@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>🧠 AI-Memory v4.2</h1>
+  <h1>🧠 AI-Memory </h1>
   <p><strong>The Open-Source Multi-AI Orchestration System</strong></p>
   <p><i>Turn any IDE into a coordinated team of AI agents: Claude, Gemini, DeepSeek, and Local Models working together.</i></p>
 
