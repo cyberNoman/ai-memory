@@ -1,0 +1,24 @@
+#!/usr/bin/env bash
+# _AI_MEMORY enforcement hook — secrets scan + protected paths guard
+BLOCKED=0
+
+# 1. Secrets scan on staged files
+PATTERNS='(api[_-]?key|secret|token|password|sk-[A-Za-z0-9]{20,}|AIza[A-Za-z0-9_\-]{30,})\s*[:=]\s*["'\''"][^"'\''"]{8,}'
+if git diff --cached --diff-filter=ACM -U0 | grep -iEq "$PATTERNS"; then
+  echo "⛔ BLOCKED: possible secret in staged changes. Use env vars (TEAM_POLICIES rule 5)."
+  BLOCKED=1
+fi
+
+# 2. Protected paths guard (reads protected_paths from PROJECT_PROFILE.json)
+if command -v python3 >/dev/null && [ -f _AI_MEMORY/PROJECT_PROFILE.json ]; then
+  PROT=$(python3 -c "import json;print('\n'.join(json.load(open('_AI_MEMORY/PROJECT_PROFILE.json'))['constraints'].get('protected_paths',[])))" 2>/dev/null)
+  for p in $PROT; do
+    case "$p" in *List*|*CONFIRMED*|"") continue;; esac
+    if git diff --cached --name-only | grep -q "^$p"; then
+      echo "⛔ BLOCKED: '$p' is LIVE_PROTECTED. Commit with CONFIRMED=1 git commit ... to override."
+      [ "$CONFIRMED" = "1" ] || BLOCKED=1
+    fi
+  done
+fi
+
+exit $BLOCKED

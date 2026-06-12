@@ -1,0 +1,51 @@
+{
+  "_instructions": "FILL THIS FIRST for every new project. This is what makes _AI_MEMORY universal — agents adapt behavior based on these fields. Hybrid tags allowed (e.g. mobile + ai_agent).",
+
+  "project": {
+    "name": "PROJECT_NAME_HERE",
+    "codename": "",
+    "owner": "PROJECT_OWNER",
+    "type_tags": ["web_saas | mobile_app | ai_agent | cybersecurity | game | content_portal | client_work | api_backend"],
+    "priority": "P0 | P1 | P2",
+    "status": "concept | design | building | testing | launched | LIVE_PROTECTED",
+    "deadline": "YYYY-MM-DD or none",
+    "one_liner": "What this project does in one sentence"
+  },
+
+  "stack": {
+    "frontend": "",
+    "backend": "",
+    "database": "",
+    "mobile": "",
+    "auth": "",
+    "payments": "e.g. Stripe / Lemon Squeezy / RevenueCat",
+    "hosting": "",
+    "ai_models_in_product": []
+  },
+
+  "constraints": {
+    "hard_rules": [
+      "Example: no FIFA trademarks, no gambling, dark mode mandatory"
+    ],
+    "protected_paths": [
+      "List files/folders NO agent may touch without CONFIRMED"
+    ],
+    "budget": "free-tier-first | paid-ok",
+    "target_market": "Global | regional | niche",
+    "compliance": "Play Store policy | App Store | GDPR | none"
+  },
+
+  "discovery": {
+    "repo_scout_done": false,
+    "mcp_scout_done": false,
+    "last_scout_run": "YYYY-MM-DD"
+  },
+
+  "team_overrides": {
+    "_note": "Optional. Override default routing for this project only.",
+    "bulk_builder": "KIMI",
+    "research": "GEMINI",
+    "polish": "DEEPSEEK",
+    "final_review": "CLAUDE"
+  }
+}
